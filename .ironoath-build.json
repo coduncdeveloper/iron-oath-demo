@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "shell": "web",
+  "configFingerprint": "29a15b4c387889a947bd533d15966d9d893a0df671928cb28df88ef590efc003",
+  "vars": [
+    "VITE_SUPABASE_URL=4ee7c0037c4a7ca5",
+    "VITE_SUPABASE_ANON_KEY=3e00737d47be259f",
+    "VITE_AUTH_REDIRECT_URL=a262c2a762f7d08f"
+  ]
+}
